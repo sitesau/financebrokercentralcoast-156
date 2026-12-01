@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1047,
+  "structure": "umbrella",
+  "slug": "financebrokercentralcoast-156",
+  "project": "mortgage-broker-central-coast-refinancing-cc3e4d4a7084511d164fc",
+  "parent_t1_ref": "financebrokercentralcoast-015",
+  "node_role": "buffer",
+  "money_target": "financebrokercentralcoast.com.au",
+  "primary_kw": "mortgage broker central coast refinancing",
+  "intended_url": "https://sites-e470-2.web.app/mortgage-broker-central-coast-refinancing-cc3e4d4a7084511d164fc/",
+  "tier": "T2",
+  "writeback_nonce": "206c9f2ce89cbb22",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/mortgage-broker-central-coast-015/",
+      "anchor": "Mortgage Broker Central Coast: A Practical Borrower Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
